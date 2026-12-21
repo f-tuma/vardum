@@ -4,7 +4,7 @@
 // Reassess this correction when changing Better Auth.
 export const hooks = {
   readPackage(pkg) {
-    if (pkg.name === "better-auth" && pkg.version === "1.7.1") {
+    if (pkg.name === "better-auth" && pkg.version === "1.7.30") {
       delete pkg.peerDependencies?.["drizzle-kit"];
       delete pkg.peerDependenciesMeta?.["drizzle-kit"];
     }

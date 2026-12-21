@@ -20,28 +20,28 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1110.0",
-    "@aws-sdk/s3-presigned-post": "3.1110.0",
-    "@better-auth/api-key": "^1.7.1",
-    "@better-auth/drizzle-adapter": "^1.7.1",
-    "@fastify/cors": "^11.3.0",
-    "@fastify/swagger": "^9.8.1",
+    "@aws-sdk/client-s3": "3.1189.0",
+    "@aws-sdk/s3-presigned-post": "3.1189.0",
+    "@better-auth/api-key": "^1.7.30",
+    "@better-auth/drizzle-adapter": "^1.7.30",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/swagger": "^9.10.0",
     "@vardum/shared": "workspace:^",
-    "better-auth": "^1.7.1",
-    "drizzle-orm": "^0.45.2",
-    "fastify": "5.12.6",
+    "better-auth": "^1.7.30",
+    "drizzle-orm": "^0.45.4",
+    "fastify": "5.12.9",
     "fastify-type-provider-zod": "^7.0.0",
-    "nodemailer": "^10.0.10",
-    "pg": "^8.23.0",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
     "pg-boss": "12.27.0",
     "saxes": "6.0.0",
-    "sharp": "0.35.5",
-    "zod": "4.6.6"
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/nodemailer": "^8.0.1",
-    "@types/pg": "8.20.0",
-    "auth": "1.7.1",
-    "drizzle-kit": "^0.31.10"
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "8.23.1",
+    "auth": "1.7.30",
+    "drizzle-kit": "^0.31.11"
   }
 }
