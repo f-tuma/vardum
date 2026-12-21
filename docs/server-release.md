@@ -8,7 +8,7 @@ CLI version and it publishes shared → CLI → MCP. Do not use that workflow fo
 this server candidate.
 
 The preparation policy covers API/worker, the standard and Dokploy gateways,
-and migrations **0000–0021**. Its explicit public compatibility clients remain
+and migrations **0000–0022**. Its explicit public compatibility clients remain
 `@vardum/cli` **0.6.0**, `@vardum/mcp` **0.2.0** and `@vardum/shared` **0.2.0** on
 Node 22 or newer. `candidate.json` records these as `clientVersions`, separately
 from `sourceClientVersions` read from the exact build context. A source version
@@ -85,9 +85,9 @@ store pruning or archive-index rewriting is part of preparation.
 The manifest records commit, Git tree, platform, image tags/IDs and config IDs, archive SHA-256,
 every deployment-file checksum, all migration SHA-256 values, exact source client
 versions and the separate public compatibility versions. Migration verification
-requires the exact 0000–0021 tag/index order, strict JSON, and positive safe-integer
+requires the exact 0000–0022 tag/index order, strict JSON, and positive safe-integer
 `when` values in strictly increasing order; Drizzle uses those timestamps.
-The final reviewed tag is `0021_vard_folder_uses`; every migration digest
+The final reviewed tag is `0022_better_auth_account_issuer_removal`; every migration digest
 must agree with both its copied SQL bytes and the verified file inventory. Missing,
 extra, reordered or duplicate migration tags are rejected. Older retained bundles
 keep their original bundled verifier, journal, manifest and SQL bytes; this source
