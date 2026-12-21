@@ -33,7 +33,7 @@
     "fastify-type-provider-zod": "^7.0.0",
     "nodemailer": "^10.6.7",
     "pg": "^8.23.1",
-    "pg-boss": "12.42.0",
+    "pg-boss": "12.27.0",
     "saxes": "6.0.0",
     "sharp": "0.35.6",
     "zod": "4.6.7"
