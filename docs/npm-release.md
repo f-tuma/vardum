@@ -259,7 +259,7 @@ no database migration beyond the upload/import baseline.
 
 ## Prepare and test
 
-Use Node 22.23.3 and the root `packageManager` version of pnpm (12.4.2). From a clean
+Use Node 22.23.3 and the root `packageManager` version of pnpm (12.30.1). From a clean
 checkout of a future release commit with new, unpublished version numbers:
 
 ```sh

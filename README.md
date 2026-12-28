@@ -75,7 +75,7 @@ URLs keep the origin without an `/app` suffix.
 
 ## Local development
 
-Requires Node.js 22+, `pnpm@12.4.2` and Docker with Compose.
+Requires Node.js 22+, `pnpm@12.30.1` and Docker with Compose.
 
 ```sh
 cp .env.example .env

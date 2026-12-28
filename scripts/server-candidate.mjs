@@ -26,7 +26,7 @@ const migrationTags = [
   "0020_vard_definition_bindings", "0021_vard_folder_uses", "0022_better_auth_account_issuer_removal",
 ];
 const sourcePackagePaths = ["apps/cli", "apps/mcp", "packages/shared"];
-const sources = { postgres: "postgres:17-alpine", rustfs: "rustfs/rustfs:1.0.1@sha256:1803faef57627e2d9c2e7d89d655d712ddded5389040054987163043fecb6a3c", "rustfs-init": "amazon/aws-cli:2.36.47" };
+const sources = { postgres: "postgres:17-alpine", rustfs: "rustfs/rustfs:1.0.1@sha256:1803faef57627e2d9c2e7d89d655d712ddded5389040054987163043fecb6a3c", "rustfs-init": "amazon/aws-cli:2.44.8" };
 const payload = [
   "compose.production.yml", "compose.dokploy.yml", "compose.dokploy.dev.yml",
   ".env.production.example", ".env.dokploy.example", "docker/nginx.conf",
