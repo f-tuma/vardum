@@ -24,7 +24,7 @@ async function fixture({ sourceVersions, apiRuntime } = {}) {
     const config = JSON.stringify({ architecture: "amd64", os: "linux", role, rootfs });
     return { config, Id: `sha256:${hash(config)}`, Os: "linux", Architecture: "amd64", RootFS: { Type: rootfs.type, Layers: rootfs.diff_ids } };
   };
-  for (const [tag, role] of [["postgres:17-alpine", "postgres"], ["rustfs/rustfs:1.0.1@sha256:1803faef57627e2d9c2e7d89d655d712ddded5389040054987163043fecb6a3c", "rustfs"], ["amazon/aws-cli:2.36.47", "rustfs-init"]]) store.set(tag, image(role));
+  for (const [tag, role] of [["postgres:17-alpine", "postgres"], ["rustfs/rustfs:1.0.1@sha256:1803faef57627e2d9c2e7d89d655d712ddded5389040054987163043fecb6a3c", "rustfs"], ["amazon/aws-cli:2.44.8", "rustfs-init"]]) store.set(tag, image(role));
   const execute = async (command, args, options) => {
     if (command === "git" && args[0] === "archive") {
       await run("tar", ["--exclude=node_modules", "--exclude=dist", "-cf", args[3], "-C", options.cwd,
